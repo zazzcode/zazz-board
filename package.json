@@ -60,5 +60,8 @@
     "monorepo"
   ],
   "author": "Michael Woytowitz",
-  "license": "ISC"
+  "license": "ISC",
+  "overrides": {
+    "katex@0.16.47": "0.18.10"
+  }
 }
