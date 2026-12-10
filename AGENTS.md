@@ -86,6 +86,18 @@ blindly refresh local skills from upstream. See [README §Updating vendored skil
 
 Ignored upstream skills include `sqlcmd` (SQL Server; we use PostgreSQL) and `jira-api` (we use Zazz Board).
 
+## Dependency remediation (Zazzles)
+
+Zazzles skills are in `.agents/skills`, `.claude/skills`.
+Load `zazzles-dependency-remediation` for vulnerable dependencies. It names the companion skills when needed.
+Start with `.zazzles/SETUP.md`. Settings are in `.zazzles/config.json`, and local run files in `.zazzles/runs/` stay out of Git.
+Apply the skill's run authority before changing dependencies, retiring a teaching scenario or
+publishing. A remediation request on this delivery target runs unattended by default: the agent
+plans, fixes and reviews, records each decision in the plan and stops early only for the listed
+exceptions. A separate reference lab keeps its teaching scenarios. Opening draft pull requests
+needs the grant in the start request (or the committer's answer later); the agent never merges or
+marks a pull request ready.
+
 ---
 
 ## Handoff Documents
