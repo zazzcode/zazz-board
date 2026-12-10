@@ -9,6 +9,9 @@
     "node_modules/**",
     "api/node_modules/**",
     "client/node_modules/**",
-    "client/dist/**"
+    "client/dist/**",
+    ".agents/skills/zazzles-*/**",
+    ".claude/skills/zazzles-*/**",
+    ".zazzles/**"
   ]
 }

@@ -26,6 +26,9 @@ api/.env.local
 !.zazz/ephemeral/
 !.zazz/ephemeral/README.md
 
+# Zazzles local audit output (.zazzles/runs/ is ignored by its own .gitignore)
+.zazzles/ephemeral/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
