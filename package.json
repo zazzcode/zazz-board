@@ -60,5 +60,13 @@
     "monorepo"
   ],
   "author": "Michael Woytowitz",
-  "license": "ISC"
+  "license": "ISC",
+  "overrides": {
+    "micromark-extension-math": {
+      "katex": "0.18.10"
+    },
+    "@esbuild-kit/core-utils": {
+      "esbuild": "0.25.12"
+    }
+  }
 }
